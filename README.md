@@ -1,17 +1,39 @@
-# KENWOOD KA-74 / PIONEER DECK — 31-Band True Hz RTA & Universal Audio Player
+## 🇬🇧 English
 
-Ein nativer Windows-Desktop-Audioplayer im Retro-HiFi-Design mit **eingebauter FFmpeg-Engine** (spielt jedes Audioformat ab) und einem **kalibrierten 31-Band ISO-Terzband-Spektrumanalysator (20 Hz – 20 kHz)**.
+Native retro Hi-Fi desktop audio player for Windows 10/11 (x64) with a built-in FFmpeg engine (`PyAV`), a true **31-band ISO 1/3-octave spectrum analyzer (20 Hz – 20 kHz)**, a **10-band graphic equalizer**, a **playlist with live search**, as well as **Dolphin OEL & MP4 video visualizers**.
 
-## Features
-- **Universal-Audio-Engine (FFmpeg / PyAV):** Spielt `.mp3`, `.flac`, `.wav`, `.ogg`, `.opus`, `.m4a`, `.aac`, `.wma`, `.alac`, `.aiff`, `.ac3`, `.dts`, `.webm` und `.mka` ohne externe Codecs ab.
-- **Echter 31-Band ISO 1/3-Oktav Real-Time Analyzer (RTA):** Kalibrierte Frequenzen von `20 Hz` bis `20 kHz`, `0 dB` bis `-60 dBFS` Skala, Peak-Hold-Indikatoren und Live-Peak-Frequenzanzeige.
-- **3 Visualizer-Modi:** Reiner 31-Band Hz-Analyzer, RTA + Pioneer-OEL-Delfin oder RTA + eigenes MP4-Hintergrundvideo.
-- **USB-Stick Ready:** Erkennt Musikdateien im eigenen Verzeichnis oder auf eingesteckten USB-Sticks automatisch.
+### What's New in v1.2.1
+- **Manual 10-Band Graphic Equalizer (`USER` Mode):** Expandable 10-band EQ (`31 Hz` to `16 kHz`, `-12 dB` to `+12 dB`) with a one-click `FLAT (0 dB)` reset.
+- **Live Gain & Real-Time DSP Presets:** Fixed live volume gain control (`0.20x` – `2.50x`) and real-time audio processing for `NATURAL`, `B.BOOST`, `ROCK`, `POPS`, and `USER`.
+- **Playlist Sidebar & Live Search:** Browse loaded tracks directly in the window, filter songs in real time (`Ctrl+F`), and use `SHUFFLE` / `REPEAT`.
+- **Eco-CPU Engine:** Optimized rendering and native audio output for minimal CPU usage.
 
-## Installation & Start (Windows 10 / 11 64-Bit)
-1. Lade **`HiFiPlayer-Setup-x64.exe`** (oder `HiFiPlayer.exe`) aus den Releases herunter.
-2. **Hinweis zu Windows SmartScreen:** Da die App nicht kostenpflichtig signiert ist, erscheint beim ersten Start eventuell ein blauer Hinweis (*„Der Computer wurde durch Windows geschützt“*). Klicke dort einfach auf **„Weitere Informationen“** -> **„Trotzdem ausführen“**.
+### Features
+- **All Audio Formats:** MP3, FLAC, WAV, OGG, OPUS, M4A, AAC, WMA, ALAC, AIFF, AC3, DTS, WEBM
+- **True 31-Band ISO RTA:** Live FFT spectrum analyzer with dBFS scale, peak hold, and real-time peak frequency readout in Hz/kHz
+- **Visual Modes:** Switch between pure `RTA`, `RTA + Dolphin OEL`, and custom `RTA + MP4 Video`
 
-## Tastenkürzel
-- **Leertaste:** Play / Pause
-- **Pfeil Rechts / Links:** Nächster / Vorheriger Titel
+### Installation (Windows 10 / 11)
+1. Download **`HiFiPlayer-Setup-x64-v1.2.1.exe`** (or the `.zip` archive) below under **Assets** and run the installer.
+2. If Windows SmartScreen displays a warning: Click **"More info"** -> **"Run anyway"**.
+
+---
+
+## 🇩🇪 Deutsch
+
+Nativer Retro Hi-Fi Desktop Audio-Player für Windows 10/11 (x64) mit eingebauter FFmpeg-Engine (`PyAV`), echtem **31-Band ISO-Terzband-Analyzer (20 Hz – 20 kHz)**, **10-Band Graphic Equalizer**, **Playlist mit Live-Suche** sowie **Delfin-OEL & MP4-Video-Visualizer**.
+
+### Neu in v1.2.1
+- **Manueller 10-Band Graphic Equalizer (`USER`-Modus):** Aufklappbarer 10-Band-EQ (`31 Hz` bis `16 kHz`, `-12 dB` bis `+12 dB`) inklusive `FLAT (0 dB)`-Reset.
+- **Live-Gain & Echtzeit-DSP-Presets:** Reparierter Live-Gain-Regler (`0.20x` – `2.50x`) sowie hörbare Klanganpassung für `NATURAL`, `B.BOOST`, `ROCK`, `POPS` und `USER`.
+- **Playlist-Seitenleiste & Live-Suche:** Alle geladenen Songs direkt im Fenster verwalten, in Echtzeit durchsuchen (`Strg+F`) sowie `SHUFFLE` & `REPEAT` nutzen.
+- **Eco-CPU-Engine:** Optimierte Darstellung und native Audio-Ausgabe für minimalen CPU-Verbrauch.
+
+### Features
+- **Alle Audioformate:** MP3, FLAC, WAV, OGG, OPUS, M4A, AAC, WMA, ALAC, AIFF, AC3, DTS, WEBM
+- **Echter 31-Band ISO RTA:** Live FFT-Spektrumanalysator mit dBFS-Skala, Peak-Hold und Peak-Frequenzanzeige in Hz/kHz
+- **Ansichts-Modi:** Umschaltbar zwischen reinem `RTA`, `RTA + Delfin-OEL` und eigenem `RTA + MP4-Video`
+
+### Installation (Windows 10 / 11)
+1. Lade **`HiFiPlayer-Setup-x64-v1.2.1.exe`** (bzw. das `.zip`-Archiv) unten unter **Assets** herunter und starte das Setup.
+2. Falls Windows SmartScreen einen Hinweis anzeigt: Klicke auf **„Weitere Informationen“** -> **„Trotzdem ausführen“**.
