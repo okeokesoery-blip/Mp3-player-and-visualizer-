@@ -17,6 +17,10 @@ Native retro Hi-Fi desktop audio player for Windows 10/11 (x64) with a built-in 
 1. Download **`HiFiPlayer-Setup-x64-v1.2.1.exe`** (or the `.zip` archive) below under **Assets** and run the installer.
 2. If Windows SmartScreen displays a warning: Click **"More info"** -> **"Run anyway"**.
 
+### Bonus: Classic Pioneer Dolphin OEL Video
+- You can download the classic **Dolphin OEL visualizer video (`.mp4`)** under **Releases -> Assets** (or directly from the repository files).
+- Open the player, click **`MP4 VIDEO`**, and select the downloaded `.mp4` file to play it as your live background visualizer.
+
 ---
 
 ## 🇩🇪 Deutsch
@@ -37,3 +41,8 @@ Nativer Retro Hi-Fi Desktop Audio-Player für Windows 10/11 (x64) mit eingebaute
 ### Installation (Windows 10 / 11)
 1. Lade **`HiFiPlayer-Setup-x64-v1.2.1.exe`** (bzw. das `.zip`-Archiv) unten unter **Assets** herunter und starte das Setup.
 2. Falls Windows SmartScreen einen Hinweis anzeigt: Klicke auf **„Weitere Informationen“** -> **„Trotzdem ausführen“**.
+
+### Bonus: Klassisches Pioneer Delfin-OEL-Video
+- Das klassische **Delfin-OEL-Visualizer-Video (`.mp4`)** findest du zum Herunterladen unter **Releases -> Assets** (oder direkt oben in den Repository-Dateien).
+- Klicke im Player einfach auf **`MP4 VIDEO`** und wähle die heruntergeladene `.mp4`-Datei aus, um sie als Live-Hintergrund abzuspielen.
+ 
